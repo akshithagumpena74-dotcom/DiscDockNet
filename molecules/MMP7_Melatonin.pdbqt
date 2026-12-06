@@ -1,0 +1,65 @@
+MODEL        1
+USER    Run = 1
+USER    DPF = Melatonin.dpf
+USER  
+USER    Estimated Free Energy of Binding    =   -6.53 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =   16.31 uM (micromolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -7.52 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -7.38 kcal/mol
+USER        Electrostatic Energy            =   -0.14 kcal/mol
+USER    (2) Final Total Internal Energy     =   -0.44 kcal/mol
+USER    (3) Torsional Free Energy           =   +1.19 kcal/mol
+USER    (4) Unbound System's Energy         =   -0.24 kcal/mol
+USER    
+USER    
+USER    NEWDPF move C:\Users\akshi\OneDrive\Documents\DiscDockNet\03_Prepared_Molecules\Melatonin.pdbqt
+USER    NEWDPF about -0.054300 -0.186500 -0.123200
+USER    NEWDPF tran0 -26.583927 -22.248539 -6.060119
+USER    NEWDPF quaternion0 -0.415312 0.645985 0.640181 -0.019699
+USER    NEWDPF axisangle0 -0.415393 0.646110 0.640305 -177.742486
+USER    NEWDPF quat0 -0.415393 0.646110 0.640305 -177.742486
+USER    NEWDPF dihe0 73.51 28.85 157.84 169.00 
+USER  keepresnum = 1 
+USER  
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_13 
+REMARK    2  A    between atoms: N_4  and  C_10 
+REMARK       I    between atoms: N_4  and  C_15 
+REMARK    3  A    between atoms: C_5  and  C_7 
+REMARK    4  A    between atoms: C_7  and  C_10 
+USER                              x       y       z     vdW  Elec       q    Type
+USER                           _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N   UNL d   1     -23.912 -21.068  -6.663 -0.34 +0.08    -0.365 N 
+ATOM      2  C   UNL d   1     -25.958 -21.433  -7.444 -0.46 +0.01    -0.029 A 
+ATOM      3  C   UNL d   1     -26.015 -21.444  -6.022 -0.44 -0.00    +0.001 A 
+ATOM      4  C   UNL d   1     -24.719 -21.212  -5.557 -0.53 -0.00    +0.043 A 
+ATOM      5  C   UNL d   1     -24.651 -21.200  -7.808 -0.31 -0.03    +0.096 A 
+ATOM      6  C   UNL d   1     -27.049 -21.629  -5.083 -0.38 +0.01    +0.051 A 
+ATOM      7  C   UNL d   1     -24.403 -21.156  -4.195 -0.56 +0.00    +0.033 A 
+ATOM      8  C   UNL d   1     -26.749 -21.576  -3.717 -0.47 +0.02    +0.069 A 
+ATOM      9  C   UNL d   1     -25.445 -21.343  -3.282 -0.44 +0.01    +0.039 A 
+ATOM     10  H   UNL d   1     -22.918 -20.890  -6.634 +0.08 -0.06    +0.165 HD
+ENDROOT
+BRANCH   2  11
+ATOM     11  C   UNL d   1     -27.088 -21.637  -8.371 -0.31 -0.01    +0.060 C 
+BRANCH  11  12
+ATOM     12  C   UNL d   1     -27.979 -20.398  -8.560 -0.35 -0.04    +0.127 C 
+BRANCH  12  13
+ATOM     13  N   UNL d   1     -29.371 -20.740  -8.680 -0.13 -0.00    -0.361 N 
+ATOM     14  C   UNL d   1     -30.344 -20.304  -7.793 -0.34 -0.00    +0.213 C 
+ATOM     15  O   UNL d   1     -30.152 -19.586  -6.814 -0.86 -0.01    -0.274 OA
+ATOM     16  C   UNL d   1     -31.721 -20.787  -8.164 -0.28 -0.01    +0.117 C 
+ATOM     17  H   UNL d   1     -29.644 -21.331  -9.460 +0.08 -0.01    +0.162 HD
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+BRANCH   8  18
+ATOM     18  O   UNL d   1     -27.744 -21.753  -2.802 -0.86 -0.14    -0.356 OA
+ATOM     19  C   UNL d   1     -28.239 -23.080  -2.635 -0.48 +0.05    +0.210 C 
+ENDBRANCH   8  18
+TORSDOF 4
+TER
+ENDMDL
