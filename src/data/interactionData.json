@@ -1,0 +1,772 @@
+﻿[
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Baicalein",
+        "Residue":  "LEU",
+        "Residue_Number":  "176",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.13",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Baicalein",
+        "Residue":  "ALA",
+        "Residue_Number":  "177",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.48",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Baicalein",
+        "Residue":  "ALA",
+        "Residue_Number":  "177",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.74",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Baicalein",
+        "Residue":  "ALA",
+        "Residue_Number":  "177",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.18",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Baicalein",
+        "Residue":  "HIS",
+        "Residue_Number":  "214",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.03",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Baicalein",
+        "Residue":  "GLN",
+        "Residue_Number":  "215",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.03",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Curcumin",
+        "Residue":  "ALA",
+        "Residue_Number":  "211",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.41",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Curcumin",
+        "Residue":  "HIS",
+        "Residue_Number":  "214",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.30",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Curcumin",
+        "Residue":  "GLN",
+        "Residue_Number":  "215",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "2.97",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Curcumin",
+        "Residue":  "HIS",
+        "Residue_Number":  "218",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.38",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Curcumin",
+        "Residue":  "HIS",
+        "Residue_Number":  "224",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.19",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Curcumin",
+        "Residue":  "PRO",
+        "Residue_Number":  "234",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.13",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Melatonin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.48",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Melatonin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.74",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Melatonin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.95",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Melatonin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.26",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.43",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.26",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.48",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.03",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.94",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.44",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.45",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.24",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.48",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "3.07",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.94",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Quercetin",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.77",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Resveratrol",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.9",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Resveratrol",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.64",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP7",
+        "Compound":  "Resveratrol",
+        "Residue":  "",
+        "Residue_Number":  "",
+        "Protein_Atom":  "",
+        "Distance_A":  "2.94",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "GLU",
+        "Residue_Number":  "411",
+        "Protein_Atom":  "OE1",
+        "Distance_A":  "3.1",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.92",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.13",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "GLU",
+        "Residue_Number":  "411",
+        "Protein_Atom":  "OE1",
+        "Distance_A":  "2.56",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "ASP",
+        "Residue_Number":  "377",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.32",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "LEU",
+        "Residue_Number":  "379",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.84",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.32",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Baicalein",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.07",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "HIS",
+        "Residue_Number":  "410",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.01",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.94",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.11",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.85",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "LEU",
+        "Residue_Number":  "379",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.71",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.3",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Curcumin",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.32",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Melatonin",
+        "Residue":  "LEU",
+        "Residue_Number":  "379",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.95",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Melatonin",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.47",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "SER",
+        "Residue_Number":  "440",
+        "Protein_Atom":  "O",
+        "Distance_A":  "3.14",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "LEU",
+        "Residue_Number":  "379",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.43",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.32",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.9",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.99",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.91",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "THR",
+        "Residue_Number":  "407",
+        "Protein_Atom":  "OG1",
+        "Distance_A":  "2.85",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "LEU",
+        "Residue_Number":  "379",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.26",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.9",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.51",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Quercetin",
+        "Residue":  "HIS",
+        "Residue_Number":  "420",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "3.42",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Resveratrol",
+        "Residue":  "THR",
+        "Residue_Number":  "444",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.64",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Resveratrol",
+        "Residue":  "HIS",
+        "Residue_Number":  "420",
+        "Protein_Atom":  "NE2",
+        "Distance_A":  "2.98",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Resveratrol",
+        "Residue":  "SER",
+        "Residue_Number":  "441",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.98",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Resveratrol",
+        "Residue":  "LEU",
+        "Residue_Number":  "379",
+        "Protein_Atom":  "N",
+        "Distance_A":  "2.87",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Resveratrol",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "N",
+        "Distance_A":  "3.05",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "ADAMTS5",
+        "Compound":  "Resveratrol",
+        "Residue":  "GLY",
+        "Residue_Number":  "380",
+        "Protein_Atom":  "O",
+        "Distance_A":  "2.93",
+        "Interaction_Category":  "Distance-based polar contact",
+        "Source_Method":  "PyMOL distance calculation"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Curcumin",
+        "Residue":  "LEU",
+        "Residue_Number":  164,
+        "Protein_Atom":  "N",
+        "Distance_A":  2.73,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Curcumin",
+        "Residue":  "ALA",
+        "Residue_Number":  167,
+        "Protein_Atom":  "N",
+        "Distance_A":  2.97,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Curcumin",
+        "Residue":  "THR",
+        "Residue_Number":  224,
+        "Protein_Atom":  "N",
+        "Distance_A":  3.21,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Baicalein",
+        "Residue":  "LEU",
+        "Residue_Number":  164,
+        "Protein_Atom":  "N",
+        "Distance_A":  3.01,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Baicalein",
+        "Residue":  "HIS",
+        "Residue_Number":  201,
+        "Protein_Atom":  "NE2",
+        "Distance_A":  3.14,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Resveratrol",
+        "Residue":  "LEU",
+        "Residue_Number":  164,
+        "Protein_Atom":  "N",
+        "Distance_A":  2.96,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Resveratrol",
+        "Residue":  "HIS",
+        "Residue_Number":  201,
+        "Protein_Atom":  "NE2",
+        "Distance_A":  3.27,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Melatonin",
+        "Residue":  "TYR",
+        "Residue_Number":  223,
+        "Protein_Atom":  "N",
+        "Distance_A":  3.21,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Melatonin",
+        "Residue":  "THR",
+        "Residue_Number":  224,
+        "Protein_Atom":  "N",
+        "Distance_A":  3.05,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Quercetin",
+        "Residue":  "LEU",
+        "Residue_Number":  164,
+        "Protein_Atom":  "N",
+        "Distance_A":  3.32,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Quercetin",
+        "Residue":  "HIS",
+        "Residue_Number":  201,
+        "Protein_Atom":  "NE2",
+        "Distance_A":  2.89,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    },
+    {
+        "Protein":  "MMP13",
+        "Compound":  "Quercetin",
+        "Residue":  "TYR",
+        "Residue_Number":  223,
+        "Protein_Atom":  "N",
+        "Distance_A":  2.76,
+        "Interaction_Category":  "Potential H-bond candidate",
+        "Source_Method":  "MMP13 interaction notes"
+    }
+]

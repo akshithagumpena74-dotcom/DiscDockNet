@@ -1,0 +1,78 @@
+MODEL        8
+USER    Run = 8
+USER    DPF = Quercetin.dpf
+USER  
+USER    Estimated Free Energy of Binding    =   -8.48 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =  612.48 nM (nanomolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -8.43 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -8.35 kcal/mol
+USER        Electrostatic Energy            =   -0.09 kcal/mol
+USER    (2) Final Total Internal Energy     =   -2.59 kcal/mol
+USER    (3) Torsional Free Energy           =   +1.79 kcal/mol
+USER    (4) Unbound System's Energy         =   -0.75 kcal/mol
+USER    
+USER    
+USER    NEWDPF move C:\Users\akshi\OneDrive\Documents\DiscDockNet\03_Prepared_Molecules\Quercetin.pdbqt
+USER    NEWDPF about 0.159500 0.020200 0.086900
+USER    NEWDPF tran0 -27.825819 -22.891300 -6.536647
+USER    NEWDPF quaternion0 0.364940 -0.682799 -0.632849 -0.010311
+USER    NEWDPF axisangle0 0.364959 -0.682835 -0.632883 -178.818469
+USER    NEWDPF quat0 0.364959 -0.682835 -0.632883 -178.818469
+USER    NEWDPF dihe0 -19.64 -36.15 176.64 -46.46 -128.02 -22.11 
+USER  keepresnum = 1 
+USER  
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_2  and  C_12 
+REMARK    2  A    between atoms: O_3  and  C_14 
+REMARK    3  A    between atoms: O_5  and  C_16 
+REMARK    4  A    between atoms: O_6  and  C_20 
+REMARK    5  A    between atoms: O_7  and  C_22 
+REMARK    6  A    between atoms: C_10  and  C_11 
+USER                              x       y       z     vdW  Elec       q    Type
+USER                           _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL d   1     -26.939 -22.765  -7.050 -0.15 -0.00    -0.306 OA
+ATOM      2  O   UNL d   1     -27.572 -21.956  -3.106 -0.90 -0.10    -0.284 OA
+ATOM      3  C   UNL d   1     -26.191 -21.701  -5.000 -0.40 +0.01    +0.084 A 
+ATOM      4  C   UNL d   1     -26.032 -22.013  -6.349 -0.37 +0.00    +0.096 A 
+ATOM      5  C   UNL d   1     -28.069 -23.222  -6.391 -0.25 +0.01    +0.123 A 
+ATOM      6  C   UNL d   1     -28.337 -22.999  -5.091 -0.34 +0.02    +0.152 A 
+ATOM      7  C   UNL d   1     -27.382 -22.195  -4.291 -0.24 +0.05    +0.223 A 
+ATOM      8  C   UNL d   1     -25.232 -20.932  -4.337 -0.42 +0.01    +0.085 A 
+ATOM      9  C   UNL d   1     -24.910 -21.559  -7.043 -0.50 -0.01    +0.075 A 
+ATOM     10  C   UNL d   1     -23.950 -20.790  -6.384 -0.58 -0.02    +0.071 A 
+ATOM     11  C   UNL d   1     -24.112 -20.478  -5.033 -0.38 -0.00    +0.074 A 
+ENDROOT
+BRANCH   5  12
+ATOM     12  C   UNL d   1     -28.959 -24.015  -7.257 -0.32 +0.00    +0.004 A 
+ATOM     13  C   UNL d   1     -30.222 -23.528  -7.592 -0.33 +0.00    +0.053 A 
+ATOM     14  C   UNL d   1     -31.064 -24.278  -8.414 -0.29 +0.01    +0.099 A 
+ATOM     15  C   UNL d   1     -30.643 -25.516  -8.898 -0.25 +0.00    +0.098 A 
+ATOM     16  C   UNL d   1     -29.380 -26.004  -8.563 -0.33 -0.00    +0.040 A 
+ATOM     17  C   UNL d   1     -28.538 -25.253  -7.743 -0.26 +0.00    +0.017 A 
+BRANCH  14  18
+ATOM     18  O   UNL d   1     -32.296 -23.793  -8.733 -0.14 -0.00    -0.358 OA
+ATOM     19  H   UNL d   1     -32.775 -24.443  -9.272 -0.09 -0.01    +0.218 HD
+ENDBRANCH  14  18
+BRANCH  15  20
+ATOM     20  O   UNL d   1     -31.456 -26.257  -9.703 -0.14 +0.03    -0.358 OA
+ATOM     21  H   UNL d   1     -32.359 -25.906  -9.668 -0.47 -0.06    +0.218 HD
+ENDBRANCH  15  20
+ENDBRANCH   5  12
+BRANCH   6  22
+ATOM     22  O   UNL d   1     -29.455 -23.496  -4.456 -0.29 -0.06    -0.355 OA
+ATOM     23  H   UNL d   1     -29.426 -23.271  -3.512 +0.18 +0.04    +0.218 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL d   1     -25.340 -20.598  -3.020 -0.23 -0.08    -0.360 OA
+ATOM     25  H   UNL d   1     -26.232 -20.274  -2.823 -0.04 +0.05    +0.217 HD
+ENDBRANCH   8  24
+BRANCH  10  26
+ATOM     26  O   UNL d   1     -22.855 -20.345  -7.059 -0.48 +0.19    -0.361 OA
+ATOM     27  H   UNL d   1     -23.147 -19.892  -7.869 -0.31 -0.18    +0.217 HD
+ENDBRANCH  10  26
+TORSDOF 6
+TER
+ENDMDL
